@@ -120,7 +120,12 @@ function App() {
 
     </header>
 
-    <section className="hero">
+    <section
+      className="hero"
+      style={{
+        backgroundImage: `url(${import.meta.env.BASE_URL}images/hero.jpg)`
+      }}
+    >
 
       <div className="hero-overlay"></div>
 
