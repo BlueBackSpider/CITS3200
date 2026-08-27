@@ -95,15 +95,12 @@ function App() {
       <div className="header-inner">
 
         <div className="logos">
-          <img
-            src="/images/uwa-logo.svg"
-            alt="The University of Western Australia"
-          />
+          <img src={`${import.meta.env.BASE_URL}images/uwa-logo.svg`} />
 
           <div className="logo-divider"></div>
 
           <img
-            src="/images/oceans-institute.svg"
+            src={`${import.meta.env.BASE_URL}images/oceans-institute.svg`}
             alt="Oceans Institute"
           />
         </div>
