@@ -1,0 +1,20 @@
+:root {
+  --oi-blue: #1C2E5B;
+  --oi-cyan: #62D5FF;
+  --oi-navy: #0A1B2E;
+  --uwa-gold: #DAAA00;
+  --uwa-blue: #003087;
+
+  --white: #ffffff;
+  --light-background: #f5f7fa;
+  --text-dark: #1a1a1a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}

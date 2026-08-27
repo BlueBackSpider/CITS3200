@@ -1,0 +1,77 @@
+{
+  "marineBiodiversity": {
+    "name": "Marine Biodiversity",
+    "description": "Diversity of life in the sea, from genes to ecosystems, and how we conserve species, habitats and ecological processes.",
+    "color": "hsl(0, 52%, 88%)"
+  },
+  "maritimeLawAndPolicy": {
+    "name": "Maritime Law and Policy",
+    "description": "Legal and governance frameworks for ocean use, shipping, resources and environmental protection, including policy design and compliance.",
+    "color": "hsl(24, 52%, 88%)"
+  },
+  "marineGenomics": {
+    "name": "Marine Genomics",
+    "description": "Genomic approaches to understand marine organisms’ evolution, adaptation, population structure and health.",
+    "color": "hsl(48, 52%, 88%)"
+  },
+  "marineAndSpatialEcology": {
+    "name": "Marine and Spatial Ecology",
+    "description": "Patterns and processes in marine ecosystems, mapping habitats and connectivity, and assessing cumulative human impacts.",
+    "color": "hsl(72, 52%, 88%)"
+  },
+  "archaeologyAndCulturalHeritage": {
+    "name": "Archaeology and Cultural Heritage",
+    "description": "Underwater and coastal archaeology and the preservation of maritime cultural heritage and human–ocean histories.",
+    "color": "hsl(96, 52%, 88%)"
+  },
+  "conservationPlanningAndEcosystemRestoration": {
+    "name": "Conservation Planning and Ecosystem Restoration",
+    "description": "Designing protected areas and management strategies, and restoring degraded marine and coastal ecosystems.",
+    "color": "hsl(120, 52%, 88%)"
+  },
+  "climateLaw": {
+    "name": "Climate Law",
+    "description": "Law and regulation for climate mitigation and adaptation, including carbon, emissions, justice and the ocean–climate nexus.",
+    "color": "hsl(144, 52%, 88%)"
+  },
+  "environmentalAndResourceEconomicsAndPolicy": {
+    "name": "Environmental and Resource Economics and Policy",
+    "description": "Economic analysis of marine resources and ecosystem services to inform policy, incentives and sustainable management.",
+    "color": "hsl(168, 52%, 88%)"
+  },
+  "environmentalAndHumanGeography": {
+    "name": "Environmental and Human Geography",
+    "description": "Human–environment interactions in coastal and marine settings, socio‑ecological systems and place‑based change.",
+    "color": "hsl(192, 52%, 88%)"
+  },
+  "environmentalFluidMechanics": {
+    "name": "Environmental Fluid Mechanics",
+    "description": "Physics of flows in oceans, coasts and estuaries governing mixing, transport, sediment dynamics and pollutants.",
+    "color": "hsl(216, 52%, 88%)"
+  },
+  "marineGeoscience": {
+    "name": "Marine Geoscience",
+    "description": "Seafloor geology, sedimentology and plate tectonics, including coastal geomorphology and past climate archives.",
+    "color": "hsl(240, 52%, 88%)"
+  },
+  "marineParksAndFisheriesScience": {
+    "name": "Marine Parks and Fisheries Science",
+    "description": "Science to support marine protected areas and fisheries management, including stock assessment and bycatch reduction.",
+    "color": "hsl(264, 52%, 88%)"
+  },
+  "natureBasedSolutions": {
+    "name": "Nature-based Solutions",
+    "description": "Using ecosystems like mangroves, reefs and seagrasses for coastal protection, blue carbon and climate resilience.",
+    "color": "hsl(288, 52%, 88%)"
+  },
+  "oceanAndCoastalEngineering": {
+    "name": "Ocean and Coastal Engineering",
+    "description": "Engineering of coastal infrastructure and hazard mitigation, accounting for waves, shoreline change and resilience.",
+    "color": "hsl(312, 52%, 88%)"
+  },
+  "oceanography": {
+    "name": "Oceanography",
+    "description": "Study of physical, chemical, biological and geological processes of the ocean system and their global influence.",
+    "color": "hsl(336, 52%, 88%)"
+  }
+}

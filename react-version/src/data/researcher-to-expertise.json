@@ -1,0 +1,2679 @@
+[
+  {
+    "pureID": "15813",
+    "name": "Karl Wyrwoll",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "16350",
+    "name": "Gregory Ivey",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Oceanography",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "17351",
+    "name": "Sarah Dunlop",
+    "expertise": [
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "17621",
+    "name": "Gary Kendrick",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "18921",
+    "name": "David Haig",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "19566",
+    "name": "Mark Randolph",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "20259",
+    "name": "Carolyn Oldham",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Oceanography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "20839",
+    "name": "Charitha Pattiaratchi",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "21983",
+    "name": "Ming Zheng",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "22445",
+    "name": "Jane Prince",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "23664",
+    "name": "Gregory Acciaioli",
+    "expertise": [
+      "Environmental and human geography",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "24072",
+    "name": "David Pannell",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "24765",
+    "name": "Andrea Gaynor",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Environmental and human geography",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "25770",
+    "name": "Shaun Collin",
+    "expertise": [
+      "Marine biodiversity",
+      "Oceanography",
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "26224",
+    "name": "Liang Cheng",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "31680",
+    "name": "Pauline Grierson",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy",
+      "Climate Law"
+    ]
+  },
+  {
+    "pureID": "31839",
+    "name": "Sharon Mascher",
+    "expertise": [
+      "Climate Law",
+      "Environmental and Resource Economics and Policy",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "32029",
+    "name": "Phillip Watson",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Marine geoscience",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "32621",
+    "name": "Mark Bransby",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "33923",
+    "name": "Michael Burton",
+    "expertise": [
+      "Environmental and human geography",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "35505",
+    "name": "Thomas Braunl",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "43245",
+    "name": "Natasha Pauli",
+    "expertise": [
+      "Environmental and human geography",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "43869",
+    "name": "Dianne McLean",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "46142",
+    "name": "John Callow",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Oceanography",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "50306",
+    "name": "Marion Cambridge",
+    "expertise": [
+      "Nature-based solutions",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "51494",
+    "name": "Nicole Jones",
+    "expertise": [
+      "Oceanography",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "53252",
+    "name": "Belinda Cannell",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "54381",
+    "name": "Matthew Hipsey",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "56019",
+    "name": "Thomas Wernberg-Moller",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "57624",
+    "name": "Alistair Paterson",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Maritime law and policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "59204",
+    "name": "Lai Woo",
+    "expertise": [
+      "Oceanography",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "60354",
+    "name": "Timothy French",
+    "expertise": [
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "63286",
+    "name": "James Doherty",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Marine geoscience",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "64843",
+    "name": "Andrew Grime",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "67522",
+    "name": "Luke Twomey",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "70853",
+    "name": "Fabio Boschetti",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "71257",
+    "name": "Susan Gourvenec",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "75383",
+    "name": "Timothy Mazzarol",
+    "expertise": [
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "78002",
+    "name": "Craig Lawrence",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "78009",
+    "name": "Jennifer Verduin",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "79835",
+    "name": "Atakelty Hailu",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "87155",
+    "name": "Conleth O'Loughlin",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "90847",
+    "name": "Benedict Radford",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "93010",
+    "name": "Harriet Paterson",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "94504",
+    "name": "Peter Cook",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Marine biodiversity",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "95446",
+    "name": "Alistar Robertson",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "96445",
+    "name": "Peta Clode",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "98261",
+    "name": "Mohammed Bennamoun",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "98613",
+    "name": "Thomas Hatton",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "98690",
+    "name": "Anas Ghadouani",
+    "expertise": [
+      "Nature-based solutions",
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "99350",
+    "name": "Christophe Gaudin",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "104240",
+    "name": "Britta Bienen",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "106603",
+    "name": "Carmen Elrick-Barr",
+    "expertise": [
+      "Environmental and human geography",
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "108781",
+    "name": "Adrian Keating",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "112095",
+    "name": "Mark Reynolds",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "113716",
+    "name": "Hui Chua",
+    "expertise": [
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "116084",
+    "name": "Jessica Meeuwig",
+    "expertise": [
+      "Maritime law and policy",
+      "Marine parks and fisheries science",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "119494",
+    "name": "Farid Boussaid",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Ocean and coastal engineering",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "120333",
+    "name": "Nicola Mitchell",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Maritime law and policy"
+    ]
+  },
+  {
+    "pureID": "121407",
+    "name": "Renae Hovey",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "126061",
+    "name": "Muhammad Hossain",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental and Resource Economics and Policy",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "126714",
+    "name": "Scott Draper",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Ocean and coastal engineering",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "127333",
+    "name": "Benjamin Fitzpatrick",
+    "expertise": [
+      "Nature-based solutions",
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "127802",
+    "name": "Hongwei An",
+    "expertise": [
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "134073",
+    "name": "Mehrdad Kimiaei",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "137883",
+    "name": "Abbie Rogers",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "137977",
+    "name": "David White",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Marine geoscience",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "142667",
+    "name": "Ryan Lowe",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "142937",
+    "name": "John Statton",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "149450",
+    "name": "Bryan Boruff",
+    "expertise": [
+      "Environmental and human geography",
+      "Nature-based solutions",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "151029",
+    "name": "Parwinder Kaur",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "152381",
+    "name": "Julian Clifton",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "153635",
+    "name": "Tongming Zhou",
+    "expertise": [
+      "Environmental fluid mechanics",
+      "Ocean and coastal engineering",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "154717",
+    "name": "Miles Parsons",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "160640",
+    "name": "Grzegorz Skrzypek",
+    "expertise": [
+      "Marine geoscience",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "160671",
+    "name": "Jennifer Kelley",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "162523",
+    "name": "Matthew Rayson",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "165445",
+    "name": "Elizabeth Sinclair",
+    "expertise": [
+      "Marine genomics",
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "169126",
+    "name": "Timothy Langlois",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine parks and fisheries science",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "171644",
+    "name": "Yasha Hetzel",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Oceanography",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "177962",
+    "name": "Katrina Davis",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy",
+      "Maritime law and policy"
+    ]
+  },
+  {
+    "pureID": "179072",
+    "name": "Ram Pandit",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "179377",
+    "name": "Ivan Haigh",
+    "expertise": [
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "182825",
+    "name": "Malcolm McCulloch",
+    "expertise": [
+      "Oceanography",
+      "Conservation planning and ecosystem restoration",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "184950",
+    "name": "Sarath Wijeratne",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "186847",
+    "name": "Julie Trotter",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "195192",
+    "name": "Richard Evans",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "195324",
+    "name": "Paola Magni",
+    "expertise": [
+      "Environmental and human geography",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "203001",
+    "name": "Sharyn Hickey",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "204447",
+    "name": "Andrew Heyward",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "204461",
+    "name": "Mark Meekan",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "204606",
+    "name": "Timothy Cooper",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Environmental and Resource Economics and Policy",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "204746",
+    "name": "Martial Depczynski",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "204750",
+    "name": "Rebecca Fisher",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "204771",
+    "name": "Christine Schoenberg",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "204772",
+    "name": "James Gilmour",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "204880",
+    "name": "Michele Thums",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "206221",
+    "name": "Carlos Duarte Quesada",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Oceanography",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "207586",
+    "name": "Thomas Holmes",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "207592",
+    "name": "Shaun Wilson",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine parks and fisheries science",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "207593",
+    "name": "Stuart Field",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "207610",
+    "name": "Kim Friedman",
+    "expertise": [
+      "Maritime law and policy",
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "212256",
+    "name": "Matthew Fraser",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine geoscience",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "212626",
+    "name": "Samuel Stanier",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "214166",
+    "name": "Peter Veth",
+    "expertise": []
+  },
+  {
+    "pureID": "214889",
+    "name": "Andrew Pomeroy",
+    "expertise": [
+      "Oceanography",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "215561",
+    "name": "Eric Raes",
+    "expertise": [
+      "Oceanography",
+      "Marine genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "216688",
+    "name": "Paul Thomson",
+    "expertise": [
+      "Oceanography",
+      "Marine biodiversity",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "216788",
+    "name": "Emma de Jong",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "216949",
+    "name": "Todd Bond",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Marine parks and fisheries science",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "218397",
+    "name": "Erika Techera",
+    "expertise": [
+      "Maritime law and policy",
+      "Archaeology and Cultural Heritage",
+      "Climate Law"
+    ]
+  },
+  {
+    "pureID": "224018",
+    "name": "Julian Partridge",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine genomics",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "224197",
+    "name": "Jan Hemmi",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "227946",
+    "name": "Youngho Kim",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "228297",
+    "name": "Luke Thomas",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "231332",
+    "name": "Anna-Lee Jessop",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "232551",
+    "name": "Jeffrey Hansen",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "232617",
+    "name": "Paul Erftemeijer",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "236110",
+    "name": "Zachary Aman",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "240158",
+    "name": "Vivienne Westbrook",
+    "expertise": [
+      "Archaeology and Cultural Heritage",
+      "Environmental and human geography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "240384",
+    "name": "Laura Burton",
+    "expertise": []
+  },
+  {
+    "pureID": "242012",
+    "name": "Ronen Galaiduk",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "244222",
+    "name": "Verena Schoepf",
+    "expertise": [
+      "Marine biodiversity",
+      "Oceanography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "246182",
+    "name": "Michael Cuttler",
+    "expertise": [
+      "Oceanography",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "249028",
+    "name": "Michalakis Efthymiou",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "249951",
+    "name": "Ana Martins Sequeira",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "249977",
+    "name": "Wenhua Zhao",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "250618",
+    "name": "Hugh Wolgamot",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "253458",
+    "name": "Angela Rossen",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "253871",
+    "name": "David Mickler",
+    "expertise": [
+      "Maritime law and policy",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "254867",
+    "name": "Claire Ross",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine genomics",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "255229",
+    "name": "Caleb Goods",
+    "expertise": [
+      "Climate Law",
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "255644",
+    "name": "Antonino Fogliani",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "260564",
+    "name": "Luke Smith",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "260598",
+    "name": "Maryam Abdolahpour",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Nature-based solutions",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "263785",
+    "name": "Jacqueline Batley",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Marine biodiversity",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "263894",
+    "name": "Zoe Richards",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "264776",
+    "name": "Matthew Eliot",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "381273",
+    "name": "Gabriel Maciel de Souza Vianna",
+    "expertise": []
+  },
+  {
+    "pureID": "381343",
+    "name": "Carlin Bowyer",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "3248609",
+    "name": "Maria Jose Gonzalez-Bernat",
+    "expertise": [
+      "Maritime law and policy",
+      "Conservation planning and ecosystem restoration",
+      "Climate Law",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "3638132",
+    "name": "Alaya Spencer-Cotton",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "4149743",
+    "name": "Sabrina Fossette-Halot",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "4306902",
+    "name": "Jonathan Mitchell",
+    "expertise": [
+      "Marine Genomics",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "4528073",
+    "name": "Belinda Martin",
+    "expertise": [
+      "Marine biodiversity",
+      "Environmental and human geography",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "4583582",
+    "name": "Charlotte Birkmanis",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Nature-based solutions",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "4769661",
+    "name": "Ivica Janekovic",
+    "expertise": [
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "4770163",
+    "name": "Bradley Norman",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "4771630",
+    "name": "Yit Heng Chooi",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "5148608",
+    "name": "Philipp Bayer",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Marine biodiversity",
+      "Nature-based solutions",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "5188893",
+    "name": "Simone Cosoli",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "5352466",
+    "name": "Graham Symonds",
+    "expertise": [
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "7134797",
+    "name": "Stephanie King",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "7197654",
+    "name": "Arie Van Rooijen",
+    "expertise": [
+      "Oceanography",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "7412322",
+    "name": "Simon Allen",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "7841279",
+    "name": "Linda Grand",
+    "expertise": [
+      "Environmental and human geography",
+      "Marine and spatial ecology",
+      "Archaeology and cultural heritage"
+    ]
+  },
+  {
+    "pureID": "8230438",
+    "name": "Jade Lindley",
+    "expertise": [
+      "Maritime law and policy",
+      "Climate Law",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "9178454",
+    "name": "Ian Milne",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "9322806",
+    "name": "Jana Orszaghova",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "9750670",
+    "name": "Juan He",
+    "expertise": [
+      "Maritime law and policy",
+      "Environmental and Resource Economics and Policy",
+      "Climate Law"
+    ]
+  },
+  {
+    "pureID": "9750743",
+    "name": "Paul Bergey",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "9756353",
+    "name": "Lifen Chen",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "9807938",
+    "name": "Anna Katrina Cresswell",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "9818537",
+    "name": "Victorien Paumard",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "11515363",
+    "name": "Dirk Rijnsdorp",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "11593610",
+    "name": "Xiao Sun",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "11644020",
+    "name": "Moyra Wilson",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "12318965",
+    "name": "Aleksey Sadekov",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "12854504",
+    "name": "Zahra Bagheri",
+    "expertise": [
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "13253504",
+    "name": "Ana Maria Giraldo Ospina",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "13755992",
+    "name": "Guy McCauley",
+    "expertise": []
+  },
+  {
+    "pureID": "14575799",
+    "name": "Dirk Zeller",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "14576562",
+    "name": "Jessica Kolbusz",
+    "expertise": [
+      "Oceanography",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "14577980",
+    "name": "Mirjam Van Der Mheen",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "14995104",
+    "name": "Elisabeth Jung",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "14995802",
+    "name": "Rebecca Green",
+    "expertise": [
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "17124722",
+    "name": "Ian Goodwin",
+    "expertise": [
+      "Marine geoscience",
+      "Marine and spatial ecology",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "17511677",
+    "name": "Brooke Gibbons",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "21237271",
+    "name": "Johanna Zimmerhackel",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "21799894",
+    "name": "Hannah Jean Calich",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "22791495",
+    "name": "Ana Cristina Manero Ruiz",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "22906327",
+    "name": "David Deeley",
+    "expertise": []
+  },
+  {
+    "pureID": "23536860",
+    "name": "Nina Marn",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "23919864",
+    "name": "Heather Denham",
+    "expertise": []
+  },
+  {
+    "pureID": "24541583",
+    "name": "Wiebke Ebeling",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "24756305",
+    "name": "Sebastian Rauschert",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "25018471",
+    "name": "Matthew Navarro",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "25403760",
+    "name": "Jerin Mathew George",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "25403769",
+    "name": "Lucy Arrowsmith",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "25549115",
+    "name": "Peter Scott",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "25895371",
+    "name": "Tafesse Estifanos",
+    "expertise": [
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "26288144",
+    "name": "Camille Grimaldi",
+    "expertise": [
+      "Oceanography",
+      "Marine and spatial ecology",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "32739105",
+    "name": "Albert Pessarrodona Silvestre",
+    "expertise": []
+  },
+  {
+    "pureID": "33571990",
+    "name": "Paula Joy Cartwright",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "33712839",
+    "name": "Malindi Gammon",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "34692474",
+    "name": "Julia Wiener Reisser",
+    "expertise": [
+      "Oceanography",
+      "Marine biodiversity",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "35776448",
+    "name": "Michael O'Leary",
+    "expertise": [
+      "Marine geoscience",
+      "Marine biodiversity",
+      "Archaeology and Cultural Heritage"
+    ]
+  },
+  {
+    "pureID": "36392885",
+    "name": "Lincoln Ashley Hood",
+    "expertise": [
+      "Maritime law and policy",
+      "Environmental and Resource Economics and Policy",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "37121352",
+    "name": "Claire Doll",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "37895350",
+    "name": "Prema Arasu",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "37970901",
+    "name": "Katarina Doughty",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Nature-based solutions",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "38235667",
+    "name": "Benjamin Reilly",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Maritime law and policy"
+    ]
+  },
+  {
+    "pureID": "40080679",
+    "name": "Paige Maroni",
+    "expertise": [
+      "Oceanography",
+      "Marine geoscience",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "40275452",
+    "name": "Shamit Saggar",
+    "expertise": [
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "42455913",
+    "name": "Andrew Zulberti",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "43417756",
+    "name": "Matilda Murley",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Environmental and human geography",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "43623665",
+    "name": "Simon Jarman",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "43829824",
+    "name": "Isobel Sewell",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Nature-based solutions",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "46573371",
+    "name": "Joshua Bonesso",
+    "expertise": [
+      "Marine geoscience",
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "46721053",
+    "name": "Adi Zvifler",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "47005404",
+    "name": "Curtis Rollins",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "47691319",
+    "name": "Gavin Partridge",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine biodiversity",
+      "Marine genomics"
+    ]
+  },
+  {
+    "pureID": "47768975",
+    "name": "Jennifer Lavers",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "52212872",
+    "name": "George Cresswell",
+    "expertise": []
+  },
+  {
+    "pureID": "52220809",
+    "name": "Brett Molony",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine and spatial ecology",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "53486331",
+    "name": "Renan Marcelo Leal Campos Fonseca Da Silva",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "54726494",
+    "name": "Luke Wheat",
+    "expertise": [
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "55749392",
+    "name": "Adi Kurniawan",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "57972090",
+    "name": "Juan Francisco Guarracino",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "58437699",
+    "name": "Georg Fritz",
+    "expertise": [
+      "Marine Genomics",
+      "Nature-based solutions",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "59693711",
+    "name": "Claude Spencer",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "63316095",
+    "name": "Yusmiana Puspitaningsih Rahayu",
+    "expertise": [
+      "Nature-based solutions",
+      "Conservation planning and ecosystem restoration",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "65611183",
+    "name": "Molly Rose Moustaka",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine parks and fisheries science",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "65750406",
+    "name": "Karen Dexter",
+    "expertise": [
+      "Environmental and human geography",
+      "Marine and spatial ecology",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "65750652",
+    "name": "Michaela Dommisse",
+    "expertise": [
+      "Nature-based solutions",
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "69840221",
+    "name": "Christopher Pestell",
+    "expertise": [
+      "Oceanography",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "72870501",
+    "name": "Priscila Goncalves",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "75053160",
+    "name": "Nicolino D'Adamo",
+    "expertise": [
+      "Oceanography",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "75905830",
+    "name": "Michael David Taylor",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "77816656",
+    "name": "Asha De Vos",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "77994959",
+    "name": "Matthew Hatcher",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "79031221",
+    "name": "Diego Barneche Rosado",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "80578209",
+    "name": "Juliano Nietiedt",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Marine geoscience",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "80824078",
+    "name": "Samuel Lloyd Eric Thompson",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "92057731",
+    "name": "Matthew Eliot",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "92848499",
+    "name": "Bingchang Zhang",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "94625999",
+    "name": "Christopher Thompson",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Marine parks and fisheries science"
+    ]
+  },
+  {
+    "pureID": "102633058",
+    "name": "Zhechen Hou",
+    "expertise": [
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "106734825",
+    "name": "Alan Jamieson",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine geoscience",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "110819624",
+    "name": "Thomas William Crutchett",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "115316365",
+    "name": "Anthony Worby",
+    "expertise": [
+      "Oceanography",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "115316381",
+    "name": "Christopher Fulton",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "115763404",
+    "name": "Patrick Lawrence Morrison",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Environmental and human geography",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "116555972",
+    "name": "Yanyan Dong",
+    "expertise": [
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "116653350",
+    "name": "Christine Lynggard Hansen",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "117898014",
+    "name": "Dirima Ann Cuthbert",
+    "expertise": [
+      "Archaeology and cultural heritage",
+      "Environmental and human geography",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "124020604",
+    "name": "Vania Andreoli",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "124536049",
+    "name": "Oliver Jewell",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Oceanography",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "139526522",
+    "name": "Gabriel Vianna",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "154560597",
+    "name": "Alyssa Budd",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "158194912",
+    "name": "Rohan Brooker",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "158576692",
+    "name": "Jurgen Eric V. Valckenaere",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine parks and fisheries science",
+      "Maritime law and policy"
+    ]
+  },
+  {
+    "pureID": "158576723",
+    "name": "Nico Fassbender",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "158679345",
+    "name": "Anna Faber",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine Genomics",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "162411585",
+    "name": "Jen-Ping Peng",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "164086014",
+    "name": "Stephen Burnell",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "172325397",
+    "name": "Shannon Corrigan",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "172325409",
+    "name": "Julie Robidart",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "173638204",
+    "name": "Kate Quigley",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "174040866",
+    "name": "Sang Huynh",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "174354142",
+    "name": "Rangsiwut Keawsang",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "175129513",
+    "name": "Dinah Yunitawati",
+    "expertise": [
+      "Marine geoscience",
+      "Oceanography",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "178000966",
+    "name": "Yakup Niyazi",
+    "expertise": [
+      "Marine geoscience",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "178001124",
+    "name": "Kate Sprogis",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "191711830",
+    "name": "Lara Parata",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "191712187",
+    "name": "Molly-Mae Baker",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "192940699",
+    "name": "Amy Carmignani",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "194183175",
+    "name": "Giulia Ferretto",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "195893622",
+    "name": "Richard Edwards",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine Genomics",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "199119974",
+    "name": "Christopher Wilcox",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "214462349",
+    "name": "Samuel Starko",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "229951502",
+    "name": "Aidan James Archer",
+    "expertise": [
+      "Environmental Fluid Mechanics",
+      "Ocean and coastal engineering"
+    ]
+  },
+  {
+    "pureID": "233709381",
+    "name": "Rita Santos",
+    "expertise": [
+      "Nature-based solutions",
+      "Marine biodiversity",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "234917691",
+    "name": "Marzieh Hajiarab Derkani",
+    "expertise": [
+      "Oceanography",
+      "Ocean and coastal engineering",
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "238000621",
+    "name": "Iain Wylie",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "239605089",
+    "name": "Ana Catarina Serra Goncalves",
+    "expertise": [
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "243777127",
+    "name": "Kautilya Srivastava",
+    "expertise": [
+      "Nature-based solutions",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "249571460",
+    "name": "Sina Simona Pinter",
+    "expertise": [
+      "Oceanography",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "261687736",
+    "name": "Graeme Cumming",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine parks and fisheries science",
+      "Maritime law and policy",
+      "Environmental and human geography"
+    ]
+  },
+  {
+    "pureID": "261688622",
+    "name": "Eric Treml",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "261689017",
+    "name": "Jessica Rose Pearce",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "263244846",
+    "name": "Shinae Montie",
+    "expertise": [
+      "Nature-based solutions",
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "265305011",
+    "name": "Jessica Spijkers",
+    "expertise": [
+      "Maritime law and policy",
+      "Marine parks and fisheries science",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "265305016",
+    "name": "Allison McInnes",
+    "expertise": [
+      "Oceanography",
+      "Marine Genomics",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "271261208",
+    "name": "Lauren Elysha Heddle",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "272912294",
+    "name": "Georgia Nester",
+    "expertise": [
+      "Marine genomics",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "276664495",
+    "name": "Paolo Cortelezzi",
+    "expertise": [
+      "Nature-based solutions",
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "279184892",
+    "name": "Arthur Filoche",
+    "expertise": [
+      "Oceanography",
+      "Environmental Fluid Mechanics",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "279479216",
+    "name": "Elin Thomas",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "286022892",
+    "name": "James Kemp",
+    "expertise": [
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "287314566",
+    "name": "Lianna Gendall",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "291961709",
+    "name": "Alfredo Marchio",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "292643610",
+    "name": "Naima Lopez Rodriguez",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "304142768",
+    "name": "Brett Gonzalez",
+    "expertise": [
+      "Marine Genomics",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "313566816",
+    "name": "Stephen Swearer",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine parks and fisheries science",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "320179688",
+    "name": "Ilaria Gliottone",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "320181051",
+    "name": "Michele Trevisson",
+    "expertise": [
+      "Environmental fluid mechanics",
+      "Ocean and coastal engineering",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "321710358",
+    "name": "Hannah Mary Williams",
+    "expertise": [
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "321710609",
+    "name": "Taina Goncalves Loureiro",
+    "expertise": [
+      "Marine and spatial ecology",
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "327924457",
+    "name": "Teigan Georgia Collins",
+    "expertise": [
+      "Oceanography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "327933810",
+    "name": "Denise Swanborn",
+    "expertise": [
+      "Oceanography",
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "332314094",
+    "name": "John Blinco",
+    "expertise": [
+      "Marine Genomics"
+    ]
+  },
+  {
+    "pureID": "335661104",
+    "name": "Kosuke Sando",
+    "expertise": [
+      "Oceanography",
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "342487734",
+    "name": "Vikram Singh",
+    "expertise": [
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics",
+      "Marine geoscience"
+    ]
+  },
+  {
+    "pureID": "354343489",
+    "name": "Siwat Kongwarakom",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "445470365",
+    "name": "Ulysse Lebrec",
+    "expertise": [
+      "Marine geoscience",
+      "Ocean and coastal engineering",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "454638449",
+    "name": "Rean Gilbert",
+    "expertise": [
+      "Maritime law and policy",
+      "Environmental and Resource Economics and Policy",
+      "Conservation planning and ecosystem restoration",
+      "Climate Law"
+    ]
+  },
+  {
+    "pureID": "456950670",
+    "name": "Tim Sawyer",
+    "expertise": [
+      "Oceanography",
+      "Ocean and coastal engineering",
+      "Environmental fluid mechanics"
+    ]
+  },
+  {
+    "pureID": "489645892",
+    "name": "Valeriya Komyakova",
+    "expertise": [
+      "Marine biodiversity",
+      "Conservation planning and ecosystem restoration",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "503872837",
+    "name": "Osmar Luiz",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Marine parks and fisheries science",
+      "Marine biodiversity"
+    ]
+  },
+  {
+    "pureID": "503872856",
+    "name": "Damian Thomson",
+    "expertise": [
+      "Marine parks and fisheries science",
+      "Marine and spatial ecology",
+      "Oceanography"
+    ]
+  },
+  {
+    "pureID": "503873206",
+    "name": "Ben D'Antonio",
+    "expertise": [
+      "Marine biodiversity",
+      "Marine and spatial ecology"
+    ]
+  },
+  {
+    "pureID": "526839863",
+    "name": "Sander Scheffers",
+    "expertise": [
+      "Marine biodiversity",
+      "Oceanography",
+      "Nature-based solutions"
+    ]
+  },
+  {
+    "pureID": "381273",
+    "name": "Gabriel Maciel de Souza Vianna",
+    "expertise": [
+      "Conservation planning and ecosystem restoration",
+      "Environmental and Resource Economics and Policy"
+    ]
+  },
+  {
+    "pureID": "13755992",
+    "name": "Guy McCauley",
+    "expertise": [
+      "Environmental Fluid Mechanics"
+    ]
+  },
+  {
+    "pureID": "32739105",
+    "name": "Albert Pessarrodona Silvestre",
+    "expertise": [
+      "Nature-based Solutions",
+      "Conservation planning and ecosystem restoration"
+    ]
+  },
+  {
+    "pureID": "52212872",
+    "name": "George Cresswell",
+    "expertise": [
+      "Marine and spatial ecology"
+    ]
+  }
+]
